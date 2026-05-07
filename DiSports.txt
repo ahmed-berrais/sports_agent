@@ -1,0 +1,78 @@
+## Health & Fitness Knowledge Base
+
+### 1. Exercise Splits
+
+#### Push/Pull/Legs Split
+- Push: Chest, Shoulders, Triceps.
+- Pull: Back, Biceps, Rear Delts.
+- Legs: Quadriceps, Hamstrings, Calves, Glutes.
+- Best for: Building muscle and strength, especially for intermediate lifters.
+
+#### Upper/Lower Split
+- Upper: Chest, Back, Shoulders, Arms.
+- Lower: Legs, Core.
+- Best for: Strength and hypertrophy, fitting well with 4-day routines.
+
+#### Full-Body Workout
+- Targets all major muscle groups in each session.
+- Best for: Beginners, fat loss, or time-efficient training.
+
+#### Body Part Split
+- Each muscle group trained on separate days (e.g., Chest Day, Leg Day).
+- Best for: Advanced bodybuilders focusing on muscle isolation.
+
+### 2. Nutrition Plans
+
+#### Bulking
+- Goal: Gain muscle mass.
+- Recommended Macros: High protein, moderate carbs, moderate fats.
+- Foods: Lean meats, fish, dairy, grains, fruits, vegetables.
+- Tips: Maintain a calorie surplus, focus on progressive overload.
+
+#### Cutting
+- Goal: Lose body fat while maintaining muscle.
+- Recommended Macros: High protein, low/moderate carbs, low fats.
+- Foods: Lean meats, leafy greens, complex carbs (brown rice, oats).
+- Tips: Caloric deficit, prioritize strength training over cardio.
+
+#### Maintenance
+- Goal: Maintain current weight.
+- Recommended Macros: Balanced diet tailored to activity level.
+- Foods: Whole foods, balanced micronutrient intake.
+- Tips: Track calorie intake, maintain regular training.
+
+### 3. Sports Training
+
+#### Cardiovascular Training
+- Types: HIIT, Steady-State Cardio, Interval Training.
+- Benefits: Heart health, fat loss, endurance improvement.
+
+#### Strength Training
+- Types: Weightlifting, Bodyweight Training, Resistance Bands.
+- Benefits: Muscle growth, strength, bone density improvement.
+
+#### Endurance Training
+- Types: Long-distance running, swimming, cycling.
+- Benefits: Enhanced stamina, cardiovascular efficiency.
+
+#### Mobility & Flexibility Training
+- Types: Yoga, Stretching, Pilates.
+- Benefits: Injury prevention, improved range of motion.
+
+### 4. Health Tips & Recommendations
+
+- Adjust workouts and nutrition plans based on weight, height, goal, and previous answers.
+- Suggest personalized exercise plans (e.g., muscle building, fat loss, endurance).
+- Provide meal planning suggestions according to user goals (bulking, cutting, maintenance).
+- Recommend recovery techniques (e.g., sleep, hydration, stretching).
+
+### 5. Lifestyle Changes
+
+- Ensure proper hydration: 2-3 liters of water per day.
+- Prioritize sleep: 7-9 hours per night.
+- Manage stress through mindfulness and relaxation techniques.
+- Gradually increase exercise intensity to avoid injuries.
+
+---
+This knowledge base is intended to help the model provide expert-level recommendations based on user inputs (weight, height, goal, answers).
+
